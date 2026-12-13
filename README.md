@@ -4,4 +4,4 @@ Trencaclosques de blocs en un tauler de 7×7. Es juga des del navegador del mòb
 
 https://toniromero1973.github.io/AnurBlocks/
 
-Versió 0.24.2.
+Versió 0.24.3.
